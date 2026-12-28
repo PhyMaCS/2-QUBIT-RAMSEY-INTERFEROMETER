@@ -12,3 +12,5 @@ Exploration of a two-qubit Ramsey-style interferometric sequence for quantum mag
 - **Why 2 qubits:** Lets you inspect joint-state entanglement and correlations across the two-qubit space (and sets up the scaling discussion toward larger entangled probes).
 - **Learning layer:** Trains a neural model on user-generated simulation data to retrace Ramsey interference fringes and estimate field parameters ($B_{\parallel}$, $B_{\perp}$) from plausible datasets.
 
+![2-qubit Ramsey interferometry fringes and fit]download.png)
+*Ramsey interference fringes and neural-model fit across swept phase/time parameters *
